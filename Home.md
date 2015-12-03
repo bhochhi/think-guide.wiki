@@ -16,3 +16,5 @@ on experts, how do we select from among the crowd of experts—each telling us h
 a set of filters that expert opinion needs to get through before you rely on
 it. In other words, all expert advice is not equally valuable. Critical thinking
 enables us to be more sensibly selective among experts. 
+
+- You can only have an effective critical thinkings only if you know right questions to ask.
