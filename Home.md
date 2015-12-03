@@ -18,3 +18,8 @@ it. In other words, all expert advice is not equally valuable. Critical thinking
 enables us to be more sensibly selective among experts. 
 
 - You can only have an effective critical thinkings only if you know right questions to ask.
+- Thinking carefully is always
+an unfinished project, a story looking for an ending that will never arrive. Critical
+questions provide a stimulus and direction for critical thinking; they move us
+forward toward a continual, ongoing search for better opinions, decisions, or
+judgments.
