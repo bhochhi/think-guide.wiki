@@ -23,3 +23,4 @@ an unfinished project, a story looking for an ending that will never arrive. Cri
 questions provide a stimulus and direction for critical thinking; they move us
 forward toward a continual, ongoing search for better opinions, decisions, or
 judgments.
+- http://www.utsa.edu/trcss/gsla/docs/CriticalThinking.pdf
