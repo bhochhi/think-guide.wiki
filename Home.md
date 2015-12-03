@@ -9,7 +9,7 @@ Welcome to the think-guide wiki!
  - Carl Sagan
  - Richard Feynman
  - Steve Jobs
- - Elan Musk
+ - Elon Musk
  - John D. Rockefeller
 5. Watch 
  - Infinity
