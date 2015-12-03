@@ -5,7 +5,7 @@ Welcome to the think-guide wiki!
 1. Visual noting/ScketchNoting http://www.schrockguide.net/sketchnoting.html
 2. Leadership
 3. critical thinkings
-4. Read about these people:
+4. Know more about these people:
  - Carl Sagan
  - Richard Feynman
  - Steve Jobs
