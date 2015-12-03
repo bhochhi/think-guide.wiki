@@ -4,7 +4,7 @@ Welcome to the think-guide wiki!
 
 1. Visual noting/ScketchNoting http://www.schrockguide.net/sketchnoting.html
 2. Leadership
-3. critical things
+3. critical thinkings
 
 
 - You don't have to follow your inclinations, succumb to your limitations, obey your intuition or do what others do.
