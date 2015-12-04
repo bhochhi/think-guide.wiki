@@ -21,7 +21,7 @@ There are two ways to do Windows Authentications: Native way through the integra
      <property name="url" value="jdbc:sqlserver://host:port;DatabaseName=dbName;integratedSecurity=true" />
   </bean>
  ```
-- find  sqljdbc_auth.dll file from microsoft jdbc driver installation folder, one you installed previously from the jdbc driver [link](https://www.microsoft.com/en-US/download/details.aspx?id=11774). The path would be something like: <installation directory>\sqljdbc_<version>\<language>\auth\
+- find  sqljdbc_auth.dll file from microsoft jdbc driver installation folder, one you installed previously from the jdbc driver [link](https://www.microsoft.com/en-US/download/details.aspx?id=11774). The path would be something like: ``<installation directory>\sqljdbc_<version>\<language>\auth\``
 - copy sqljdbc_auth.dll file to your JAVA_HOME/bin folder.
 - finally start your application/webservice/appserver( like tomcat) using windows credentials that you wanted to used to connect SQL Sever. Now you can inject your datasource anyway you need it to connect the db. That should do it!!
 
