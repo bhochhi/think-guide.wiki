@@ -13,7 +13,9 @@ Welcome to the think-guide wiki!
  - John D. Rockefeller
 5. Watch 
  - Infinity
- 
+6. Know more about:
+- human engineering
+
 
 
 - You don't have to follow your inclinations, succumb to your limitations, obey your intuition or do what others do.
