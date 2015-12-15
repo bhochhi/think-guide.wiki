@@ -12,13 +12,13 @@ The difference is the naming convention each of those naming services has undert
 * __DNS__ uses the dot notation to construct the full domain name. (www.google.com) 
 * __LDAP__ uses comma to separate the components while uses key/value pair to distinguish each components. ('cn=Rupesh Bho, o=ComPlus, c=US') .
 
-With such differences, it
+With such differences, it would be nightmare for the application developers if they have to spend writing code to bring various naming servers every time they work on the application. This is where JNDI comes into play. 
 
+__JNDI__ provides the uniform standard to access any naming or directory services into your application. Remember JNDI is just interface, not implementation.
 
 
 
  
 # What is JNDI?
-A java API for naming or directory service for 
 # Why is it needed?
 # How it works?
