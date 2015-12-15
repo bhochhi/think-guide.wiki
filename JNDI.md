@@ -12,6 +12,8 @@ The difference is the naming convention each of those naming services has undert
 * __DNS__ uses the dot notation to construct the full domain name. (www.google.com) 
 * __LDAP__ uses comma to separate the components while uses key/value pair to distinguish each components. ('cn=Rupesh Bho, o=ComPlus, c=US') .
 
+With such differences, it
+
 
 
 
