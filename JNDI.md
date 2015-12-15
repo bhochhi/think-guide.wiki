@@ -6,7 +6,11 @@ When you build an application, chances are you have to depend on some other reso
  * __LDAP__ provide access to hierarchical structural information about users, networks or systems over IP network through url and other attributes names.
  * __NIS (Network Information System) or NIS+__ provides  access to file and application resources through ID and password
 
-So, the common thing is they all are naming systems that binds the name to the object of our interest. Those objects or resources may or may not be on the same host, such object could be reference the actual object in other machine. No mater where they are naming service provide the lookup service to find such object by name.
+So, the common thing is they all are naming systems that binds the name to the object of our interest. Those objects or resources may or may not be on the same host and just be reference to object. No mater where they are naming service provide the lookup service to find such object by name.
+
+The difference is the naming convention each of those naming services has undertaken. For instance:
+* __DNS__ uses the dot notation to construct the full domain name. (www.google.com) 
+* __LDAP__ uses comma to separate the components while uses key/value pair to distinguish each components. ('cn=Rupesh Bho, o=ComPlus, c=US') .
 
 
 
