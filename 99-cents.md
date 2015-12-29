@@ -1,0 +1,2 @@
+1. Knowing all latest tools, technologies and trends are important. This helps your resume and also keeps you up to date and agile. However they might not be best solution for the problem. Never get intimated by using such unproved solution for your production. This will just create stress, fear, risk and doubt. Rather try to understand existing older technology that have provided proven solution. This give you an opportunity to go deeper  understanding. 
+ 
