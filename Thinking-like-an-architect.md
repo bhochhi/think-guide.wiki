@@ -6,8 +6,6 @@
 3. Sometime, failure of a project is not because you choose one technology versus other, one language versus other or one framework vs other framework. Chances are it could be just people and more specifically, how they communicate or not communicate. So, in any software development, the success or failure depends also largely on communication and conversation. This makes smart people into an effective one. When you have a conservation, always... 
  *  **Consider people problem as learning opportunity** 
  *  **Start the conversation with right attitude and manage your own emotions**
- *  **Ask questions, listen more and never put people on the defensive**
- *  **Use diagrams and even whiteboard to communicate your ideas and to keep things simple starting from the beginnings**
- 
+ *  **Ask questions, listen more and never put people on the defensive** 
   
-These approaches not only make you effective but also teach you something every time. Also do not forget, being an architect means also leader. As a leader, you must gain respect of your co-workers to work in healthy and effective environment.
+These approaches not only make you effective but also teach you something every time. Also do not forget, being an architect means also leader. As a leader, you must gain respect of your co-workers to work in healthy and effective environment.Use diagrams or even whiteboard to communicate your ideas and to keep things simple starting from the beginnings of project. Keep your developers engaged by involving them in the architecture process. Have them in your side. 
