@@ -7,5 +7,7 @@
  *  **Consider people problem as learning opportunity** 
  *  **Start the conversation with right attitude and manage your own emotions**
  *  **Ask questions, listen more and never put people on the defensive**
+ *  **Use diagrams and even whiteboard to communicate your ideas and to keep things simple starting from the beginnings**
+ 
   
-These approaches not only make you effective but also teach you something every time.
+These approaches not only make you effective but also teach you something every time. Also do not forget, being an architect means also leader. As a leader, you must gain respect of your co-workers to work in healthy and effective environment.
