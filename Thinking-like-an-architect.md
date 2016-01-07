@@ -14,4 +14,5 @@
 
 5. Hope for the best, prepare for the worst because everything, hardware, software, networks, wires, automation, processes or even monitoring systems and including human is fallible.  So, despite all these odds, we still are hopeful and impose all the measures that monitors the systems and reduces the occurrence of failures.
 
+6. __Quantify__ all your requirements, then only you will be able to measure or test your solution effectively.
 
