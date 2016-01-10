@@ -1,4 +1,4 @@
-![How to start start-up](https://github.com/bhochhi/think-guide/blob/master/so-you-think-you-have-done-enough/12341234_639836199489476_2609214437683738355_n.png)
+![How to start start-up](https://github.com/bhochhi/think-guide/blob/master/so-you-think-you-have-done-enough/12341234_639836199489476_2609214437683738355_n.png,"How to start start-up")
 ![How angry bird started!!](https://github.com/bhochhi/think-guide/blob/master/so-you-think-you-have-done-enough/12342295_639836189489477_7615417717266144571_n.png)
 ![How to pinterest started!!](https://github.com/bhochhi/think-guide/blob/master/so-you-think-you-have-done-enough/12345435_639836162822813_3453064473228654887_n.png)
 ![Too Late to start??](https://github.com/bhochhi/think-guide/blob/master/so-you-think-you-have-done-enough/12366296_639836146156148_140868979946068061_n.png)
