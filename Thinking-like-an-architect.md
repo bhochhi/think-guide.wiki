@@ -3,7 +3,7 @@
  
 2. Complexity is not a good thing. Sometime the problem itself is complex and that may lead the complex solution. However, this might be be true all the time, You can have simple solution to the complex problem if it is done right. Now the question is just what is right way? Make sure you select the right frameworks, choose just as much what you need. Sometime framework itself so complex and bolded, you will end up with complex solution. Other right things to do will be following right design pattern. These all should result the simple and clean solution.
 
-3. Sometime, failure of a project is not because you choose one technology versus other, one language versus other or one framework vs other framework. Chances are it could be just people and more specifically, how they communicate or not communicate. So, in any software development, the success or failure depends also largely on communication and conversation. This makes smart people into an effective one. When you have a conservation, always... 
+3. Sometime, failure of a project is not because you choose one technology versus other, one language versus another or one framework vs other framework. Chances are it could be just people and more specifically, how they communicate or not communicate. So, in any software development, the success or failure depends also largely on communication and conversation. This makes smart people into an effective one. When you have a conservation, always... 
  *  **Consider people problem as learning opportunity** 
  *  **Start the conversation with right attitude and manage your own emotions**
  *  **Ask questions, listen more and never put people on the defensive** 
@@ -14,5 +14,7 @@
 
 5. Hope for the best, prepare for the worst because everything, hardware, software, networks, wires, automation, processes or even monitoring systems and including human is fallible.  So, despite all these odds, we still are hopeful and impose all the measures that monitors the systems and reduces the occurrence of failures.
 
-6. __Quantify__ all your requirements, then only you will be able to measure or test your solution effectively.
+6. Don't let your requirements be vague. Quantity them. If not, at least find the tolerance range. That way your requirements can be tested and measured effectively.
+
+7.It's never too early to think about performance. we often wait until the late of project to work on performance requirements. But that's the mistake. We should be tracking the performance at every changes in the project as mush as possible so that we can track down the root cause of performance fall very easily and quickly. I believe this is one of those skill that comes with experiences regarding what to expect and when to expect such cases during the SDLC and how to resolve efficiently.
 
