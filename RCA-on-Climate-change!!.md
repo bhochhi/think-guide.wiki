@@ -1,0 +1,1 @@
+According to NOAA, since the early 20th century the earth's temperature has increased by approximately by 1.4°F. Over this time period, atmospheric levels of greenhouse gases such as carbon dioxide (CO2) and methane (CH4) have notably increased. 
