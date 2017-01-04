@@ -35,3 +35,4 @@ As a lead:
 - I am a person of integrity. I speak through my actions. 
 - I am a person with enthusiasm, always can-do attitude.
 - I am a person of empathy: I believe every individual has life outside of work.
+- I am a person with an ability to Delegate tasks. 
