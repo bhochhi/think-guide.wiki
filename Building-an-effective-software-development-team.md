@@ -34,4 +34,4 @@ As a lead:
 - I am a good communicator about goals, responsibility, performance, expectations and feedback.
 - I am a person of integrity. I speak through my actions. 
 - I am a person with enthusiasm, always can-do attitude.
-- 
+- I am a person of empathy: I believe every individual has life outside of work.
