@@ -26,3 +26,12 @@ external world categorizes a person as either judging
 and establish deadlines they expect others to
 follow. Perceiving individuals are rather flexible and
 view deadlines only as guidelines.  
+
+
+As a lead:
+---
+- I have a vision where to go and have an ability to articulate it.
+- I am a good communicator about goals, responsibility, performance, expectations and feedback.
+- I am a person of integrity. I speak through my actions. 
+- I am a person with enthusiasm, always can-do attitude.
+- 
