@@ -1,0 +1,28 @@
+-  The human aspects of software development are more important than the technological aspects for better performance 
+
+- The MBTI is used to assess an individual’s personality style on four dimensions: social interaction, information gathering, decision making, and dealing with the external world. 
+  - The social interaction
+dimension categorizes a person
+as either an extrovert (E) or an introvert (I). Extroverts
+are people-oriented, sociable, and enjoy interacting
+with others. Introverts prefer to work alone
+and are less oriented toward social interaction. 
+  -  In the
+information-gathering dimension, a person can be
+classified as either sensing (S) or intuitive (N). A
+sensing person prefers to seek detailed information
+and actual facts, whereas an intuitive person tends to
+make impressions without emphasizing details and is
+more imaginative and futuristic.  
+  - The decision-making
+dimension categorizes a person as thinking (T) or
+feeling (F). While a thinking person makes decisions
+based on logic and objective consideration, a feeling
+person bases judgments on subjectivity and personal
+considerations. 
+  - The dimension for dealing with the
+external world categorizes a person as either judging
+(J) or perceiving (P). Judging individuals are organized
+and establish deadlines they expect others to
+follow. Perceiving individuals are rather flexible and
+view deadlines only as guidelines.  
