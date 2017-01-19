@@ -37,6 +37,7 @@ Supporting Point Three
 - Meeting and talking on phone. Especially, with video conferencing... you don't want to lock the door, they will bang it, you can't yell at them, they will cry, --Naughty papa.. -- show their face on camera. 
 - Wife thinks she can ask me for any help anytime she needed. What would you do I am not here? Can't you just pretend, I am not here? 
 - Hygiene Is an Issue 
+- Work-Life Balance Is a Challenge
 - 
 
 
