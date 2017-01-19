@@ -19,7 +19,7 @@ Supporting Point One
 Supporting Point Two  
 ***Good things***
 "In the winter, I can actually go two or three days without showering if I don't exercise. Gross, I know. But hey, if you aren't sweaty and don't get dirty, then it's better for your skin, right?"
-
+-my boxer shorts and a pair of fuzzy slippers
 -Its your house. You can work on without pants or tshirts, from bed or from toilet. Without brush nor Shower. 
   --May be we might run some hygiene issue.
 -Its your time.
