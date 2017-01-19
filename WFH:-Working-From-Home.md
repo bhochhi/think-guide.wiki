@@ -5,6 +5,8 @@ I would like to share some of my experience on WFH It went from good, bad and ug
 
 Body
 
+My calculation says. In average Man waste 52 hrs just shaving the beard. More hours are lost getting dress ready. The hr number are exponentially higher for female, I guess.
+
 Supporting Point One  
 ***All types of speculations:***  
 -Some assume you are working.
@@ -32,6 +34,7 @@ Supporting Point Three
 - After having Kids... this WFH felt like sweet apple started testing sour. Actually this Friday day things, I didn't tell to wife for few months. I never had plan telling her but she found out during office party. 
 - Meeting and talking on phone. Especially, with video conferencing... you don't want to lock the door, they will bang it, you can't yell at them, they will cry, --Naughty papa.. -- show their face on camera. 
 - Wife thinks she can ask me for any help anytime she needed. What would you do I am not here? Can't you just pretend, I am not here? 
+- Hygiene Is an Issue 
 - 
 
 
