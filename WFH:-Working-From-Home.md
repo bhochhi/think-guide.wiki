@@ -18,6 +18,8 @@ Supporting Point One
 - So much pressure... Never knew what is office time and what is personal time? 
 Supporting Point Two  
 ***Good things***
+"In the winter, I can actually go two or three days without showering if I don't exercise. Gross, I know. But hey, if you aren't sweaty and don't get dirty, then it's better for your skin, right?"
+
 -Its your house. You can work on without pants or tshirts, from bed or from toilet. Without brush nor Shower. 
   --May be we might run some hygiene issue.
 -Its your time.
