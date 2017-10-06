@@ -6,3 +6,4 @@
 ![How to Instagram started!!](https://github.com/bhochhi/think-guide/blob/master/so-you-think-you-have-done-enough/12376170_639836166156146_469816057198275906_n.png)
 ![Enough of School??](https://github.com/bhochhi/think-guide/blob/master/so-you-think-you-have-done-enough/12376825_639836142822815_4263488645718732480_n.png)
 ![Lost in Life!!](https://github.com/bhochhi/think-guide/blob/master/so-you-think-you-have-done-enough/12391782_639836176156145_61902685625974678_n.png)
+![Too Poor to Succeed?!!](https://github.com/bhochhi/think-guide/blob/master/so-you-think-you-have-done-enough/too-poor-to-succeed-whatsapp-jan-koum-infographic.png)
