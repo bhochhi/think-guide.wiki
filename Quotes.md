@@ -1,6 +1,6 @@
 
 
-### Motivating quotes  
+### Motivational/Philosophical quotes  
 1. I won't quit until I know that I truly tried.
 2. Yesterday you said tomorrow.
 3. If you don't build your dream someone will hire you to help build theirs.
@@ -17,3 +17,9 @@
 14. It doesn't matter how slowly you go, as long as you do not stop.
 15. If you want something you never had then you must do something you never did.
 16. Take risks: if you win, you will be happy; if you lose, you will be wise.
+
+### Technical Quotes
+1. Programmers know the benefits of everything and the tradeoffs of nothing. - Rich Hickey
+2. 
+
+###
