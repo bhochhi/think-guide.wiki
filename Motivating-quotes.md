@@ -1,6 +1,6 @@
 
 
-###Motivating quotes
+### Motivating quotes  
 1. I won't quit until I know that I truly tried.
 2. Yesterday you said tomorrow.
 3. If you don't build your dream someone will hire you to help build theirs.
