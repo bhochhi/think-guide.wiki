@@ -15,7 +15,7 @@
 12. If happiness is your ultimate goal, remember Somewhere, someone is happy right now with less than what you have. 
 13. Remembering that I'll be dead soon is the most important tool I've ever encountered to help make the big choices in life. Remembering that you are going to die is the best way I know to avoid the trap of thinking you have somthing to lose. ~ Steve Jobs
 14. It doesn't matter how slowly you go, as long as you do not stop.
-15. If you want something you never had then you must do something you never did.
+15. If you want something you never had then you must do something you never did. - Thomas Jefferson
 16. Take risks: if you win, you will be happy; if you lose, you will be wise.
 17. Yesterday you said tomorrow - Nike
 
