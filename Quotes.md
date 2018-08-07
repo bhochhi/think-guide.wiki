@@ -5,7 +5,7 @@
 2. Yesterday you said tomorrow.
 3. If you don't build your dream someone will hire you to help build theirs.
 4. A ship is safe in harbor, but that's not what ships are for.
-5. There's a crack in everything, that's how the light gets in.
+5. There's a crack in everything, that's how the light gets in. -Leonard Cohen
 6. What lies behind us and what lies before us are tiny matters compared to what lies within us. ~Ralph Waldo Emerson
 7. "You are rejected!!" ~ anyone
 8. "You cannot change your future, but you can change your habits. And surely your habits will change your future." ~ Dr. APJ Abdul Kalam
