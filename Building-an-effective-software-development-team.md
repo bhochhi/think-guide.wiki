@@ -36,3 +36,7 @@ As a lead:
 - I am a person with enthusiasm, always can-do attitude.
 - I am a person of empathy: I believe every individual has life outside of work.
 - I am a person with an ability to Delegate tasks. 
+
+
+Reference:
+http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.119.1882&rep=rep1&type=pdf 
