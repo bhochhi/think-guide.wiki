@@ -19,3 +19,4 @@
 16. Take risks: if you win, you will be happy; if you lose, you will be wise.
 17. Yesterday you said tomorrow - Nike
 18. Nothing is more dangerous than an idea, when you have only one idea — Émile-Auguste Chartier
+19. Always bet on the man who bets everything on himself. -old proverb
