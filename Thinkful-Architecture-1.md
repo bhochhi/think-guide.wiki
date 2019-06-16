@@ -1,4 +1,12 @@
 * low-level description: ```All architecture is design but not all design is architecture. Architecture represents the significant design decisions that shape a system, where significant is measured by cost of change``` — Grady Booch . 
-* It should have a feedback loop. It’s a cycle. [1] Ref: https://link.medium.com/RE5wLCFozX
+* [It should have a feedback loop. It’s a cycle.][1] . 
+
   _Architecture is a hypothesis, that needs to be proven by implementation and measurement_ — Tom Gilb   
   ```Architecture is an expression of an idea. Your job is to test the idea. Prove that it works. What you can build is influenced and constrained by how you build it…and vice-versa. It’s expensive to know everything upfront. You need to be okay with going back often and making changes as you move forward with the project. Architectural thinking is based on knowledge, which requires learning. Learning occurs throughout a software development project. Development increments should be based on functionality rather than component structure.```
+
+
+
+
+
+
+[1]:https://link.medium.com/RE5wLCFozX . 
