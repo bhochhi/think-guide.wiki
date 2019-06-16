@@ -18,3 +18,4 @@
 15. If you want something you never had then you must do something you never did. - Thomas Jefferson
 16. Take risks: if you win, you will be happy; if you lose, you will be wise.
 17. Yesterday you said tomorrow - Nike
+18. Nothing is more dangerous than an idea, when you have only one idea — Émile-Auguste Chartier
