@@ -8,12 +8,10 @@ Notes from [7 things you don’t know about agile architecture]
 ▪ What are the structural elements of the system?  
 ▪ How are they related to each other?  
 ▪ What are the underlying principles and rationale that guide the answers to the previous two questions?     
-* lways think of 3 things that might go wrong
-Nothing is more dangerous than an idea, when you have only one idea — Émile-Auguste Chartier
-
-We should always understand the context and richness of the software that we are designing. Based on that, we should propose at least 3 things that might go wrong. We need to validate our hypothesis on these potential failures or errors. When we are making progress developing our software, we are gaining more knowledge from things that work and don’t work. We should be comfortable starting from the beginning if we noticed a flaw in the architecture.
-
-Architectural questions and considerations when redesigning our software:
+* Always think of 3 things that might go wrong
+_Nothing is more dangerous than an idea, when you have only one idea_ — Émile-Auguste Chartier
+ We should always understand the context and richness of the software that we are designing. Based on that, we should propose at least 3 things that might go wrong. We need to validate our hypothesis on these potential failures or errors. When we are making progress developing our software, we are gaining more knowledge from things that work and don’t work. We should be comfortable starting from the beginning if we noticed a flaw in the architecture.
+ Architectural questions and considerations when redesigning our software:
 ▪ Where are the defects? Is there a reason they are distributed that way?
 ▪ Where are the ‘hard bits’? What makes them hard?
 ▪ Where are the ‘easy bits’? What makes them easy?
